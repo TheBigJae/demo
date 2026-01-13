@@ -183,3 +183,5 @@ Hibernate:
         t1_0.title 
     from
         tasks t1_0
+2026-01-13T14:47:53.230+01:00  WARN 22854 --- [taskmanagement] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m21s672ms).
+2026-01-13T15:38:37.713+01:00  WARN 22854 --- [taskmanagement] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6m44s328ms).
